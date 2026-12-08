@@ -1,25 +1,25 @@
-# Awesome China Robotics & Autonomous Vehicles Resource Hub
+# RoboWorldHub & ZhiLianHai Global Robotics Resource Hub
 
-> Curated, structured open directory of industrial robots, collaborative arms, AMR/AGV logistics fleets, low-speed autonomous vehicles, humanoid robotics components, and verified B2B sourcing channels maintained by **ZhiLianHai (Huizhou) Technology Co., Ltd.**
+> **Primary International Main Site**: [**https://roboworldhub.com**](https://roboworldhub.com) — Global Robotics Marketplace, Industrial & Embodied AI Buyers Guide, and Verified China Robot Suppliers maintained by **ZhiLianHai (Huizhou) Technology Co., Ltd.**
 
-*Auto-synced snapshot: `2026-12-08` (7 Flagship Portals)*
+*Auto-synced snapshot: `2026-12-08` (Primary International Site + 6 Ecosystem Portals)*
 
-## Core Flagship Robotics Portals & Directories
+## Primary International Flagship
 
-| Portal | Language | Focus Area | Links |
-| :--- | :---: | :--- | :--- |
-| **T-800 Global Robotics Directory** | EN | Global Robotics News, 12,351+ Company Directory, Product Specs & Buyer Selection Guides | [Browse Index](catalogs/t-800-global-directory.md) · [Visit Site](https://t-800.com) |
-| **RoboWorldHub Global Robotics Portal** | EN | Global Industrial & Embodied AI Robotics Marketplace, Matchmaking & Verified China Suppliers (4,642+ pages) | [Browse Index](catalogs/roboworldhub.md) · [Visit Site](https://roboworldhub.com) |
-| **ZhiLianHai Robotics B2B Matchmaking Hub** | ZH/EN | Double-Blind B2B Robotics Supply & Procurement Platform (549+ Verified Factories) | [Browse Index](catalogs/b2b-matchmaking.md) · [Visit Site](https://b2b.t-800.cn) |
-| **ZhiLianHai Low-Speed Autonomous Vehicles** | ZH/EN | Autonomous Logistics Vehicles, Unmanned Delivery & Mobile Retail Fleet Solutions | [Browse Index](catalogs/unmanned-vehicles.md) · [Visit Site](https://wurenche.t-800.cn) |
-| **ZhiLianHai Bionic & Humanoid Visual Hub** | ZH/EN | Bionic Humanoid Design, Exhibition & Reception Robotics Showcase | [Browse Index](catalogs/bionic-humanoid-gallery.md) · [Visit Site](https://meitu.t-800.cn) |
-| **ZhiLianHai Official Corporate Portal** | ZH | Official Group Gateway & 13-Vertical Industrial Robotics Site Network | [Browse Index](catalogs/t-800-official-portal.md) · [Visit Site](https://t-800.cn) |
-| **ZhiLianHai China Robot Trading Network** | ZH | China Robotics Trading, Equipment Wholesale, Rental & Industry News Main Hub (4,498+ pages) | [Browse Index](catalogs/oversearobot-china-hub.md) · [Visit Site](https://oversearobot.cn) |
+- **🚀 [RoboWorldHub.com — Global Robotics Trading Platform](https://roboworldhub.com)** ([Browse 30+ Highlighted Live Pages](catalogs/roboworldhub.md))
+  - English-language international flagship connecting global buyers, system integrators, and distributors with verified Chinese industrial robot, cobot, AMR/AGV, unmanned vehicle, and humanoid robotics manufacturers.
 
-## Why This Open Repository Exists
+## Full ZhiLianHai Robotics Portal Matrix
 
-- Provide international buyers, system integrators, and researchers with structured robotics specifications, sourcing guides, and live industry references.
-- Every link points to an active, HTTPS-verified robotics resource with structured Schema.org metadata, clean XML sitemaps, and active IndexNow synchronization.
+| Priority | Portal | Language | Focus Area | Links |
+| :---: | :--- | :---: | :--- | :--- |
+| **#1 Main** | **RoboWorldHub Global Robotics Portal** | **EN** | **Primary English International Robot Marketplace, Matchmaking, Wholesale & Verified Suppliers (4,642+ pages)** | [Browse Index](catalogs/roboworldhub.md) · [**Visit Site**](https://roboworldhub.com) |
+| #2 | **ZhiLianHai Robotics B2B Matchmaking Hub** | ZH/EN | Double-Blind B2B Robotics Supply & Procurement Platform (549+ Verified Factories) | [Browse Index](catalogs/b2b-matchmaking.md) · [Visit Site](https://b2b.t-800.cn) |
+| #3 | **ZhiLianHai Low-Speed Autonomous Vehicles** | ZH/EN | Autonomous Logistics Vehicles, Unmanned Delivery & Mobile Retail Fleet Solutions | [Browse Index](catalogs/unmanned-vehicles.md) · [Visit Site](https://wurenche.t-800.cn) |
+| #4 | **ZhiLianHai Bionic & Humanoid Visual Hub** | ZH/EN | Bionic Humanoid Design, Exhibition & Reception Robotics Showcase | [Browse Index](catalogs/bionic-humanoid-gallery.md) · [Visit Site](https://meitu.t-800.cn) |
+| #5 | **T-800 Robotics Directory & Guides** | EN | Robotics News, Company Directory & Selection Guides (12,351+ pages) | [Browse Index](catalogs/t-800-global-directory.md) · [Visit Site](https://t-800.com) |
+| #6 | **ZhiLianHai Official Corporate Portal** | ZH | Official Group Gateway & 13-Vertical Industrial Robotics Site Network | [Browse Index](catalogs/t-800-official-portal.md) · [Visit Site](https://t-800.cn) |
+| #7 | **ZhiLianHai China Robot Trading Network** | ZH | China Robotics Trading, Equipment Wholesale, Rental & Industry News Main Hub (4,498+ pages) | [Browse Index](catalogs/oversearobot-china-hub.md) · [Visit Site](https://oversearobot.cn) |
 
 ## License
 
