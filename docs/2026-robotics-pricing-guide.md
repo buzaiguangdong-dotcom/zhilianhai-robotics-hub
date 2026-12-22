@@ -1,21 +1,21 @@
-# 2026 Robotics Pricing & Sourcing Reference Guide (Humanoids, Quadrupeds & Cobots)
+# 2026 Robotics Pricing & Sourcing Reference Guide (Full 7-Track Benchmark)
 
 > Maintained by **ZhiLianHai (Huizhou) Technology Co., Ltd.** ([RoboWorldHub.com](https://roboworldhub.com/models/) · [OverseaRobot.cn](https://oversearobot.cn/models/))
-> Last updated: **2026-12-21**
-> Disclaimer: All prices below are public reference ranges compiled from 2026 manufacturer announcements, public retail listings, and industry reports. They are **not binding quotes**; actual pricing varies by configuration (dexterous hands, SDK/EDU tier, sensors, warranty) and order volume.
+> Last updated: **2026-12-22**
+> Disclaimer: All prices below are public reference ranges compiled from 2026 manufacturer announcements, public listings, and industry benchmarks. They are **not binding quotes**; actual pricing varies by configuration (EOAT, SDK/EDU tier, sensors, CE/UL export certification, warranty) and order volume.
 
 ---
 
 ## 1. Humanoid Robots (2026 Public Pricing Tiers)
 
-| Tier | Representative Model | 2026 Public Reference Price (CNY / Approx. USD) | Primary Use Case | Model Page |
+| Tier | Representative Model | 2026 Public Reference Price (CNY / Approx. USD) | Primary Use Case | Guide / Specs |
 |---|---|---|---|---|
-| Compact Consumer (<1m) | Songyan Bumi (小布米) | ~¥9,998 (~$1,400); EDU ~¥24,900 | Education, home companionship | — |
-| Entry Developer | Unitree R1 Air / Booster K1 | ¥29,900+ (~$4,200+) | Teaching, entry secondary dev | — |
+| Compact Consumer (<1m) | Songyan Bumi (小布米) | ~¥9,998 (~$1,400); EDU ~¥24,900 | STEM education, light companion demos | [EN Pricing Hub](https://roboworldhub.com/models/price-humanoid.html) |
+| Entry Developer | Unitree R1 Air / Booster K1 | ¥29,900+ (~$4,200+) | Teaching, entry secondary dev, RoboCup | [ZH Specs](https://oversearobot.cn/models/unitree-r1.html) |
 | Research & Events Mainstream | Unitree G1 (Base / EDU) | Base ¥85k–99k (~$12k–14k); EDU ¥169k–309k (~$24k–44k) | Embodied AI labs, trade shows | [Unitree G1 Specs](https://roboworldhub.com/models/unitree-g1.html) |
-| Compact Interactive | AgiBot Lingxi X2 Youth | ~¥98,000 (~$13,800) | Interactive demos, R&D | — |
-| Industrial Entrant | UBTECH Walker S3 | ~¥180,000 (~$25,000) | Factory sorting, material handling, QC | — |
-| Full-Size Industrial | Full-size industrial bodies (project-based) | ¥500k–700k+ (~$70k–100k+) | Turnkey automotive/factory pilots | [All Humanoids](https://roboworldhub.com/models/?cat=humanoid) |
+| Compact Interactive | AgiBot Lingxi X2 Youth | ~¥98,000 (~$13,800) | Interactive showroom demos, R&D | [ZH Specs](https://oversearobot.cn/models/agibot-x2.html) |
+| Industrial Entrant | UBTECH Walker S3 | ~¥180,000 (~$25,000) | Factory sorting, material handling, QC | [ZH Specs](https://oversearobot.cn/models/ubtech-walker-s3.html) |
+| Full-Size Industrial / Flagship | AgiBot A2 / Unitree H1 / Walker S1 | ¥300k–1M+ (~$42k–145k+) | Showroom hospitality, automotive pilots | [All Humanoids](https://roboworldhub.com/models/?cat=humanoid) |
 
 ### Key Cost Drivers When Comparing Quotes
 1. **End-Effectors**: Standard parallel grippers vs. multi-finger force-controlled dexterous hands.
@@ -31,30 +31,81 @@
 |---|---|---|---|---|
 | Consumer Entry | Unitree Go2 Air | ~¥8,997–9,997 (~$1,300–1,400) | Preset motions; no full low-level SDK | [Unitree Go2](https://roboworldhub.com/models/unitree-go2.html) |
 | Consumer Pro | Unitree Go2 Pro | ~¥15,600–18,600 (~$2,200–2,600) | Higher speed/payload; locked low-level SDK | [Unitree Go2](https://roboworldhub.com/models/unitree-go2.html) |
-| Developer / Lab | Unitree Go2 EDU | ~¥44,999–52,999 (~$6,300–7,500) | Open full SDK for algorithm R&D | [Unitree Go2](https://roboworldhub.com/models/unitree-go2.html) |
-| Heavy Industrial | Unitree B2 / B2-W | ¥399,000+ / ¥530,000+ (~$56k–75k+) | Power-grid inspection, rescue, heavy load | [Unitree B2](https://roboworldhub.com/models/unitree-b2.html) |
-| Industrial Inspection | DEEP Robotics X30 | ¥350k–750k (with industry payload) | Substations, tunnels, fire inspection | [X30 Specs](https://roboworldhub.com/models/deeprobotics-x30.html) |
-| Imported Industrial | Boston Dynamics Spot Enterprise | ¥600k–1.2M (China landed ref.) | Enterprise inspection & R&D | [Spot Specs](https://roboworldhub.com/models/boston-spot.html) |
+| Developer / Lab | Unitree Go2 EDU / Lite3 Dev | ~¥44,999–52,999 (~$6,300–7,500) | Open full SDK for algorithm R&D | [Quadruped Guide](https://roboworldhub.com/models/price-quadruped.html) |
+| Heavy Industrial | Unitree B2 / Wheeled B2-W | ¥399,000+ / ¥530,000+ (~$56k–75k+) | Power-grid inspection, rescue, 40 kg load | [Unitree B2](https://roboworldhub.com/models/unitree-b2.html) |
+| Industrial Inspection | DEEP Robotics X30 | ¥350k–750k (~$50k–105k w/ payload) | Substations, tunnels, fire inspection | [X30 Specs](https://roboworldhub.com/models/deeprobotics-x30.html) |
+| Imported Industrial | Boston Dynamics Spot Enterprise | ¥600k–1.2M (~$85k–160k+ landed) | Enterprise inspection & R&D | [Spot Specs](https://roboworldhub.com/models/boston-spot.html) |
 
 ---
 
-## 3. Collaborative Robot Arms (10–12 kg Payload Bare-Arm Reference)
+## 3. Collaborative Robot Arms (10–20 kg Bare-Arm Reference)
 
 | Model | Bare-Arm Public Reference | Typical Monthly Rental Ref. | Model Page |
 |---|---|---|---|
-| AUBO i10 / iS10 | ¥85k–135k (~$12k–19k) | ¥4,000–7,000 / mo | [AUBO i10](https://roboworldhub.com/models/aubo-i10.html) |
-| DOBOT CR10A | ¥95k–145k (~$13.5k–20.5k) | ¥4,500–7,500 / mo | [DOBOT CR10A](https://roboworldhub.com/models/dobot-cr10a.html) |
-| ELITE CS612 | ¥95k–140k (~$13.5k–20k) | ¥4,500–7,000 / mo | [ELITE CS612](https://roboworldhub.com/models/elite-cs612.html) |
-| JAKA Zu 12 | ¥110k–160k (~$15.5k–22.5k) | ¥5,000–8,000 / mo | [JAKA Zu 12](https://roboworldhub.com/models/jaka-zu12.html) |
-| Universal Robots UR20 (Heavy) | ¥320k–450k (~$45k–63k) | ¥12,000–20,000 / mo | [UR20](https://roboworldhub.com/models/ur-ur20.html) |
+| AUBO i10 / iS10 (10 kg) | ¥85k–135k (~$12k–19k) | ¥4,000–7,000 / mo | [AUBO i10](https://roboworldhub.com/models/aubo-i10.html) |
+| Han's Elfin E10 (10 kg) | ¥85k–135k (~$12k–19k) | ¥4,000–7,000 / mo | [Cobot Guide](https://roboworldhub.com/models/price-cobot.html) |
+| DOBOT CR10A (10 kg) | ¥95k–145k (~$13.5k–20.5k) | ¥4,500–7,500 / mo | [DOBOT CR10A](https://roboworldhub.com/models/dobot-cr10a.html) |
+| ELITE CS612 (12 kg) | ¥95k–140k (~$13.5k–20k) | ¥4,500–7,000 / mo | [ELITE CS612](https://roboworldhub.com/models/elite-cs612.html) |
+| JAKA Zu 12 (12 kg) | ¥110k–160k (~$15.5k–22.5k) | ¥5,000–8,000 / mo | [JAKA Zu 12](https://roboworldhub.com/models/jaka-zu12.html) |
+| Universal Robots UR20 (20 kg) | ¥320k–450k (~$45k–63k+) | ¥12,000–20,000 / mo | [UR20](https://roboworldhub.com/models/ur-ur20.html) |
 
-> **Integration reminder**: Bare-arm pricing excludes grippers/EOAT, 2D/3D vision, pedestals, safety risk assessment, and commissioning. Always request an itemized BOM when comparing system-integrator quotes.
+> **Integration reminder**: Bare-arm pricing excludes grippers/EOAT, 2D/3D vision, pedestals, safety risk assessment, and commissioning (expect **1.5×–2.2×** bare-arm price for a turnkey cell).
 
 ---
 
-## Live Interactive Tools & Chinese Reference Pages
-- English 33-Model Comparison & ROI Calculator: https://roboworldhub.com/models/
-- Chinese Humanoid Pricing Table: https://oversearobot.cn/models/price-humanoid.html
-- Chinese Quadruped Pricing Table: https://oversearobot.cn/models/price-quadruped.html
-- Chinese Cobot Pricing Table: https://oversearobot.cn/models/price-cobot.html
-- Business / Sourcing Contact: `buzaiguangdong@gmail.com`
+## 4. Industrial 6-Axis & SCARA Robots (Bare Arm + Controller Ref.)
+
+| Model | Payload / Type | Bare-Arm Public Reference | Typical Applications |
+|---|---|---|---|
+| EPSON LS6 | 6 kg 4-Axis SCARA | ¥65k–110k (~$9k–15.5k) | 3C high-speed assembly, sorting, dispensing |
+| Estun ER8-1450 / ER20 | 8–20 kg 6-Axis | ¥65k–140k (~$9k–19.5k) | Arc welding, CNC tending, domestic replacement |
+| EFORT ER20 / Inovance IR-R20 | 20 kg 6-Axis | ¥85k–150k (~$12k–21k) | Automotive tier-2 handling, welding, lithium/PV |
+| ABB IRB 1200 / FANUC M-20iD/25 | 5–25 kg 6-Axis | ¥140k–250k (~$19.5k–35k) | Precision electronics, high-reliability tending |
+| Yaskawa GP180 / ABB IRB 6700 / KUKA KR 210 | 180–300 kg Heavy | ¥280k–550k (~$39k–77k) | Body-in-white welding, heavy palletizing, foundry |
+
+---
+
+## 5. Commercial Cleaning / Floor Scrubber Robots
+
+| Model | Purchase Ref. | Monthly Rental Ref. | Efficiency & Best Fit |
+|---|---|---|---|
+| Gaussian Phantas | ¥55k–85k (~$7.7k–12k) | ¥2,200–3,800 / mo | 400–700 m²/h · Offices, showrooms, carpets |
+| PUDU CC1 (4-in-1) | ¥65k–110k (~$9k–15.5k) | ¥2,800–4,800 / mo | 700–1,000 m²/h · 15 L tank, offices/hotels |
+| ECOVACS DEEBOT PRO M1 | ¥95k–150k (~$13.5k–21k) | ¥3,800–6,000 / mo | 1,200–1,800 m²/h · 36 L tank, malls/hospitals |
+| Gaussian Scrubber 50 Pro | ¥120k–180k (~$17k–25k) | ¥4,500–7,000 / mo | 1,500–2,000 m²/h · AI spot cleaning, airports |
+| SPARKOZ TN70-PRO | ¥130k–200k (~$18k–28k) | ¥5,000–8,000 / mo | 2,500–3,000 m²/h · 70 L tank, warehouses/garages |
+
+---
+
+## 6. Warehouse AMR / AGV Mobile Robots (Unit Hardware Ref.)
+
+| Model | Payload | Unit Hardware Ref. | Navigation & Fit |
+|---|---|---|---|
+| SEER AMB-300 | 300 kg (chassis) | ¥55k–95k (~$7.7k–13.5k) | Markerless laser SLAM · 1–5 unit flexible factories |
+| Quicktron M100 | 1,000 kg | ¥65k–120k (~$9k–17k) | Laser SLAM / QR · E-commerce & factory tow replacement |
+| HIKROBOT Q3-600D | 600–1,500 kg | ¥70k–130k (~$9.8k–18k) | Hybrid SLAM + QR · Mature large-fleet RCS |
+| Geek+ P800 | 1,000 kg | ¥80k–150k (~$11k–21k) | Goods-to-person · CE/UL certified for overseas warehouses |
+
+> **System budget note**: RCS fleet software, WMS/MES integration, auto-chargers, and rack retrofits typically represent 30%–50% of small-fleet project totals.
+
+---
+
+## 7. Delivery, Hotel & Commercial Cooking Robots
+
+| Model | Purchase Ref. | Monthly Rental Ref. | Highlights |
+|---|---|---|---|
+| KEENON DINERBOT T10 | ¥35k–65k (~$5k–9k) | ¥1,500–2,800 / mo | 40 kg payload, 59 cm narrow passage, restaurant delivery |
+| PUDU BellaBot Pro | ¥45k–75k (~$6.3k–10.5k) | ¥1,800–3,200 / mo | 40 kg, 18.5" ad screen, independent suspension |
+| KEENON BUTLERBOT W3 | ¥45k–80k (~$6.3k–11k) | ¥1,800–3,500 / mo | 4 enclosed compartments, elevator integration for hotels |
+| Pcooker 5000P / Xianglu | ¥38k–90k (~$5.3k–12.5k) | ¥1,800–4,200 / mo | 380V commercial wok, auto-seasoning & auto-wash |
+
+---
+
+## Live Interactive Tools & Pricing Guides
+- **English Interactive Hub (33+ Models & ROI Calculator)**: https://roboworldhub.com/models/
+- **English Pricing Guides**: [Humanoids](https://roboworldhub.com/models/price-humanoid.html) · [Quadrupeds](https://roboworldhub.com/models/price-quadruped.html) · [Cobots](https://roboworldhub.com/models/price-cobot.html)
+- **Chinese 60-Model Hub & 10 Pricing/Selection Guides**:
+  - [Humanoid Prices](https://oversearobot.cn/models/price-humanoid.html) · [Quadruped Prices](https://oversearobot.cn/models/price-quadruped.html) · [Cobot Prices](https://oversearobot.cn/models/price-cobot.html)
+  - [Commercial Cleaning](https://oversearobot.cn/models/price-cleaning.html) · [Delivery & Cooking](https://oversearobot.cn/models/price-delivery.html) · [AMR / AGV](https://oversearobot.cn/models/price-amr-agv.html) · [Industrial 6-Axis](https://oversearobot.cn/models/price-industrial.html)
+  - [China Humanoid Makers](https://oversearobot.cn/models/ranking-humanoid.html) · [Robot Rental Guide](https://oversearobot.cn/models/robot-rental.html) · [15 Buying FAQs](https://oversearobot.cn/models/faq-buying.html)
+- **Business / Sourcing Contact**: `buzaiguangdong@gmail.com`
