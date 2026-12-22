@@ -101,11 +101,17 @@
 
 ---
 
-## Live Interactive Tools & Pricing Guides
-- **English Interactive Hub (33+ Models & ROI Calculator)**: https://roboworldhub.com/models/
-- **English Pricing Guides**: [Humanoids](https://roboworldhub.com/models/price-humanoid.html) · [Quadrupeds](https://roboworldhub.com/models/price-quadruped.html) · [Cobots](https://roboworldhub.com/models/price-cobot.html)
-- **Chinese 60-Model Hub & 10 Pricing/Selection Guides**:
+## Live Interactive Tools, Pricing Guides & Video Breakdowns
+- **English Interactive Hub (57 Model & Guide Pages · Compare & ROI Calculator)**: https://roboworldhub.com/models/
+- **English Pricing & Buying Guides (9 Hubs)**:
+  - [Humanoid Prices](https://roboworldhub.com/models/price-humanoid.html) · [Quadruped / Robot Dog Prices](https://roboworldhub.com/models/price-quadruped.html) · [Cobot Prices](https://roboworldhub.com/models/price-cobot.html)
+  - [Commercial Cleaning Robots](https://roboworldhub.com/models/price-cleaning.html) · [Delivery & Hotel Robots](https://roboworldhub.com/models/price-delivery.html) · [Warehouse AMR / AGV](https://roboworldhub.com/models/price-amr-agv.html) · [Industrial 6-Axis & SCARA](https://roboworldhub.com/models/price-industrial.html)
+  - [Robot Rental Rates](https://roboworldhub.com/models/robot-rental.html) · [Robot Buying RFQ Checklist & BOM](https://roboworldhub.com/models/rfq-checklist.html)
+- **Chinese 73-Page Hub (60 Models + 13 Pricing/Selection/Visual Guides + 1,854 Company Profiles)**:
   - [Humanoid Prices](https://oversearobot.cn/models/price-humanoid.html) · [Quadruped Prices](https://oversearobot.cn/models/price-quadruped.html) · [Cobot Prices](https://oversearobot.cn/models/price-cobot.html)
   - [Commercial Cleaning](https://oversearobot.cn/models/price-cleaning.html) · [Delivery & Cooking](https://oversearobot.cn/models/price-delivery.html) · [AMR / AGV](https://oversearobot.cn/models/price-amr-agv.html) · [Industrial 6-Axis](https://oversearobot.cn/models/price-industrial.html)
-  - [China Humanoid Makers](https://oversearobot.cn/models/ranking-humanoid.html) · [Robot Rental Guide](https://oversearobot.cn/models/robot-rental.html) · [15 Buying FAQs](https://oversearobot.cn/models/faq-buying.html)
+  - [China Humanoid Makers](https://oversearobot.cn/models/ranking-humanoid.html) · [Robot Rental Guide](https://oversearobot.cn/models/robot-rental.html) · [Showroom & Exhibition Guide](https://oversearobot.cn/models/scene-exhibition.html) · [Standard RFQ Template](https://oversearobot.cn/models/rfq-checklist.html) · [Buy vs. Rent ROI Guide](https://oversearobot.cn/models/roi-guide.html) · [15 Buying FAQs](https://oversearobot.cn/models/faq-buying.html)
+- **YouTube Video Breakdowns (`ZhilianhaiTech`)**:
+  - [2026 Cobot Prices Explained ($12k–$65k+ Bare Arm vs. Turnkey Cell)](https://www.youtube.com/watch?v=ZFluM1uUPl4)
+  - [2026 Commercial Cleaning Robot Prices ($7.7k–$28k+ Scrubber ROI)](https://www.youtube.com/watch?v=2CpEckacJJg)
 - **Business / Sourcing Contact**: `buzaiguangdong@gmail.com`
