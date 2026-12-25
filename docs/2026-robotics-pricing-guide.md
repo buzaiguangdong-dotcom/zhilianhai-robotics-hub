@@ -1,7 +1,7 @@
 # 2026 Robotics Pricing & Sourcing Reference Guide (Full 7-Track Benchmark)
 
 > Maintained by **ZhiLianHai (Huizhou) Technology Co., Ltd.** ([RoboWorldHub.com](https://roboworldhub.com/models/) · [OverseaRobot.cn](https://oversearobot.cn/models/))
-> Last updated: **2026-12-22**
+> Last updated: **2026-12-25**
 > Disclaimer: All prices below are public reference ranges compiled from 2026 manufacturer announcements, public listings, and industry benchmarks. They are **not binding quotes**; actual pricing varies by configuration (EOAT, SDK/EDU tier, sensors, CE/UL export certification, warranty) and order volume.
 
 ---
@@ -11,11 +11,14 @@
 | Tier | Representative Model | 2026 Public Reference Price (CNY / Approx. USD) | Primary Use Case | Guide / Specs |
 |---|---|---|---|---|
 | Compact Consumer (<1m) | Songyan Bumi (小布米) | ~¥9,998 (~$1,400); EDU ~¥24,900 | STEM education, light companion demos | [EN Pricing Hub](https://roboworldhub.com/models/price-humanoid.html) |
-| Entry Developer | Unitree R1 Air / Booster K1 | ¥29,900+ (~$4,200+) | Teaching, entry secondary dev, RoboCup | [ZH Specs](https://oversearobot.cn/models/unitree-r1.html) |
-| Research & Events Mainstream | Unitree G1 (Base / EDU) | Base ¥85k–99k (~$12k–14k); EDU ¥169k–309k (~$24k–44k) | Embodied AI labs, trade shows | [Unitree G1 Specs](https://roboworldhub.com/models/unitree-g1.html) |
+| Entry Developer | Unitree R1 Air / Booster K1 | ¥29,900+ (~$4,200–$6,270) | Teaching, entry secondary dev, RoboCup | [ZH Specs](https://oversearobot.cn/models/unitree-r1.html) |
+| Research & Events Mainstream | Unitree G1 (Base / EDU) | Base ¥85k–99k (~$12k–$14k); EDU ¥169k–309k (~$24k–$44k) | Embodied AI labs, trade shows | [Unitree G1 Specs](https://roboworldhub.com/models/unitree-g1.html) |
+| Home Tendon-Driven | 1X NEO | $20,000 Early Access or ~$499/mo sub | Domestic assistant pilots (regional waitlist) | [1X NEO Specs](https://roboworldhub.com/models/1x-neo.html) |
+| Full-Size Accessible | Unitree H2 / H2 Plus | Base ~$29,900; H2 Plus / EDU up to ~$100k | 182 cm / 31 DOF research & commercial flagship | [Unitree H2 Specs](https://roboworldhub.com/models/unitree-h2.html) |
 | Compact Interactive | AgiBot Lingxi X2 Youth | ~¥98,000 (~$13,800) | Interactive showroom demos, R&D | [ZH Specs](https://oversearobot.cn/models/agibot-x2.html) |
 | Industrial Entrant | UBTECH Walker S3 | ~¥180,000 (~$25,000) | Factory sorting, material handling, QC | [ZH Specs](https://oversearobot.cn/models/ubtech-walker-s3.html) |
-| Full-Size Industrial / Flagship | AgiBot A2 / Unitree H1 / Walker S1 | ¥300k–1M+ (~$42k–145k+) | Showroom hospitality, automotive pilots | [All Humanoids](https://roboworldhub.com/models/?cat=humanoid) |
+| Full-Size Industrial / Flagship | AgiBot A2 / Unitree H1-2 / Walker S1 | ¥300k–1M+ (~$42k–$145k+) | Showroom hospitality, automotive pilots | [All Humanoids](https://roboworldhub.com/models/?cat=humanoid) |
+| Enterprise Pilot / Quote-Only | Figure 02 / Agility Digit / Electric Atlas / Tesla Optimus | No open retail MSRP (RaaS / internal pilots) | Automotive, warehouse totes, R&D validation | [Figure 02](https://roboworldhub.com/models/figure-02.html) · [Optimus Status](https://roboworldhub.com/models/tesla-optimus.html) |
 
 ### Key Cost Drivers When Comparing Quotes
 1. **End-Effectors**: Standard parallel grippers vs. multi-finger force-controlled dexterous hands.
@@ -101,17 +104,21 @@
 
 ---
 
-## Live Interactive Tools, Pricing Guides & Video Breakdowns
-- **English Interactive Hub (57 Model & Guide Pages · Compare & ROI Calculator)**: https://roboworldhub.com/models/
-- **English Pricing & Buying Guides (9 Hubs)**:
+## Live Interactive Tools, Pricing Guides & Video Breakdowns (196 Verified Pages)
+- **English Interactive Hub (87 Model & Guide Pages · Compare & ROI Calculator)**: https://roboworldhub.com/models/
+- **English Pricing, Ranking & Sourcing Guides (13 Hubs)**:
   - [Humanoid Prices](https://roboworldhub.com/models/price-humanoid.html) · [Quadruped / Robot Dog Prices](https://roboworldhub.com/models/price-quadruped.html) · [Cobot Prices](https://roboworldhub.com/models/price-cobot.html)
   - [Commercial Cleaning Robots](https://roboworldhub.com/models/price-cleaning.html) · [Delivery & Hotel Robots](https://roboworldhub.com/models/price-delivery.html) · [Warehouse AMR / AGV](https://roboworldhub.com/models/price-amr-agv.html) · [Industrial 6-Axis & SCARA](https://roboworldhub.com/models/price-industrial.html)
+  - [Top Chinese Humanoids](https://roboworldhub.com/models/ranking-china-humanoids.html) · [Unitree Buying Guide](https://roboworldhub.com/models/unitree-buying-guide.html) · [Cobot vs. 6-Axis Arm](https://roboworldhub.com/models/cobot-vs-industrial-arm.html) · [Sourcing from China](https://roboworldhub.com/models/china-robot-suppliers-guide.html)
   - [Robot Rental Rates](https://roboworldhub.com/models/robot-rental.html) · [Robot Buying RFQ Checklist & BOM](https://roboworldhub.com/models/rfq-checklist.html)
-- **Chinese 73-Page Hub (60 Models + 13 Pricing/Selection/Visual Guides + 1,854 Company Profiles)**:
+- **Chinese 109-Page Hub (86 Models + 23 Pricing/Ranking/Selection Guides + 1,854 Company Profiles)**:
   - [Humanoid Prices](https://oversearobot.cn/models/price-humanoid.html) · [Quadruped Prices](https://oversearobot.cn/models/price-quadruped.html) · [Cobot Prices](https://oversearobot.cn/models/price-cobot.html)
   - [Commercial Cleaning](https://oversearobot.cn/models/price-cleaning.html) · [Delivery & Cooking](https://oversearobot.cn/models/price-delivery.html) · [AMR / AGV](https://oversearobot.cn/models/price-amr-agv.html) · [Industrial 6-Axis](https://oversearobot.cn/models/price-industrial.html)
-  - [China Humanoid Makers](https://oversearobot.cn/models/ranking-humanoid.html) · [Robot Rental Guide](https://oversearobot.cn/models/robot-rental.html) · [Showroom & Exhibition Guide](https://oversearobot.cn/models/scene-exhibition.html) · [Standard RFQ Template](https://oversearobot.cn/models/rfq-checklist.html) · [Buy vs. Rent ROI Guide](https://oversearobot.cn/models/roi-guide.html) · [15 Buying FAQs](https://oversearobot.cn/models/faq-buying.html)
-- **YouTube Video Breakdowns (`ZhilianhaiTech`)**:
+  - [China Humanoid Makers](https://oversearobot.cn/models/ranking-humanoid.html) · [Underwater ROV Makers](https://oversearobot.cn/models/ranking-underwater.html) · [Robot Rental Guide](https://oversearobot.cn/models/robot-rental.html) · [Showroom & Exhibition Guide](https://oversearobot.cn/models/scene-exhibition.html) · [Standard RFQ Template](https://oversearobot.cn/models/rfq-checklist.html) · [Buy vs. Rent ROI Guide](https://oversearobot.cn/models/roi-guide.html) · [15 Buying FAQs](https://oversearobot.cn/models/faq-buying.html)
+- **YouTube Video Breakdowns (`ZhilianhaiTech` — 5 Full 1080p Guides)**:
+  - [2026 Humanoid Robot Prices ($1,400–$100,000+)](https://www.youtube.com/watch?v=b5cJXaF9hWo)
+  - [2026 Quadruped Robot Dog Prices ($1,300–$105,000+)](https://www.youtube.com/watch?v=9eJv_leayak)
   - [2026 Cobot Prices Explained ($12k–$65k+ Bare Arm vs. Turnkey Cell)](https://www.youtube.com/watch?v=ZFluM1uUPl4)
   - [2026 Commercial Cleaning Robot Prices ($7.7k–$28k+ Scrubber ROI)](https://www.youtube.com/watch?v=2CpEckacJJg)
+  - [2026 Industrial 6-Axis & SCARA Robot Prices ($9k–$77k+ FANUC/ABB/KUKA vs Chinese OEMs)](https://www.youtube.com/watch?v=4MtEF0z7Hpg)
 - **Business / Sourcing Contact**: `buzaiguangdong@gmail.com`
