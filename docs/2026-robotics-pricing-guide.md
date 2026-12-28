@@ -1,7 +1,7 @@
 # 2026 Robotics Pricing & Sourcing Reference Guide (Full 7-Track Benchmark)
 
 > Maintained by **ZhiLianHai (Huizhou) Technology Co., Ltd.** ([RoboWorldHub.com](https://roboworldhub.com/models/) · [OverseaRobot.cn](https://oversearobot.cn/models/))
-> Last updated: **2026-12-25**
+> Last updated: **2026-12-28** (224 bilingual model, pricing & head-to-head comparison pages + 1,854 Chinese robotics company profiles)
 > Disclaimer: All prices below are public reference ranges compiled from 2026 manufacturer announcements, public listings, and industry benchmarks. They are **not binding quotes**; actual pricing varies by configuration (EOAT, SDK/EDU tier, sensors, CE/UL export certification, warranty) and order volume.
 
 ---
@@ -104,14 +104,37 @@
 
 ---
 
-## Live Interactive Tools, Pricing Guides & Video Breakdowns (196 Verified Pages)
-- **English Interactive Hub (87 Model & Guide Pages · Compare & ROI Calculator)**: https://roboworldhub.com/models/
+## 8. Head-to-Head 2026 Robot Model Comparisons (28 Bilingual Side-by-Side Pages)
+
+| Matchup | Key Trade-Off | English Comparison | Chinese Comparison |
+|---|---|---|---|
+| **Unitree G1 vs. Unitree H2** | Compact 127 cm / $12k–$44k vs. Full-size 182 cm / $29.9k–$100k | [EN Compare](https://roboworldhub.com/models/vs-unitree-g1-vs-h2.html) | [中文对比](https://oversearobot.cn/models/vs-unitree-g1-vs-h2.html) |
+| **Unitree G1 vs. AgiBot Lingxi X2** | Dynamic RL/Isaac locomotion vs. Interactive showroom voice AI | [EN Compare](https://roboworldhub.com/models/vs-unitree-g1-vs-agibot-x2.html) | [中文对比](https://oversearobot.cn/models/vs-unitree-g1-vs-agibot-x2.html) |
+| **Unitree G1 vs. EngineAI PM01** | Largest global open-source community vs. Straight-knee human gait | — | [中文对比](https://oversearobot.cn/models/vs-unitree-g1-vs-engineai-pm01.html) |
+| **Unitree R1 vs. Songyan Bumi** | Sub-$6k entry university bipedal vs. ~$1,400 K-12 STEM humanoid | [EN Compare](https://roboworldhub.com/models/vs-unitree-r1-vs-noetix-bumi.html) | [中文对比](https://oversearobot.cn/models/vs-unitree-r1-vs-noetix-bumi.html) |
+| **1X NEO vs. Unitree G1** | $20k / $499/mo home waitlist vs. Shipping open-SDK EDU hardware | [EN Compare](https://roboworldhub.com/models/vs-1x-neo-vs-unitree-g1.html) | [中文对比](https://oversearobot.cn/models/vs-1x-neo-vs-unitree-g1.html) |
+| **Figure 02 vs. UBTECH Walker S3** | US automotive pilot-only vs. Commercial China EV factory unit | [EN Compare](https://roboworldhub.com/models/vs-figure-02-vs-ubtech-walker-s3.html) | [中文对比](https://oversearobot.cn/models/vs-figure-02-vs-ubtech-walker-s3.html) |
+| **Unitree Go2 vs. DEEP Robotics Lite3** | $1.3k–$7.5k global ROS2 leader vs. Academic teaching kits | [EN Compare](https://roboworldhub.com/models/vs-unitree-go2-vs-deeprobotics-lite3.html) | [中文对比](https://oversearobot.cn/models/vs-unitree-go2-vs-deeprobotics-lite3.html) |
+| **Unitree B2 vs. DEEP Robotics X30** | 40 kg heavy payload chassis vs. Turnkey IP67 substation software | [EN Compare](https://roboworldhub.com/models/vs-unitree-b2-vs-deeprobotics-x30.html) | [中文对比](https://oversearobot.cn/models/vs-unitree-b2-vs-deeprobotics-x30.html) |
+| **Unitree B2-W vs. Boston Dynamics Spot** | Wheel-legged speed & 40 kg load vs. Western Orbit fleet compliance | [EN Compare](https://roboworldhub.com/models/vs-unitree-b2w-vs-boston-spot.html) | [中文对比](https://oversearobot.cn/models/vs-unitree-b2w-vs-boston-spot.html) |
+| **AUBO i10 vs. DOBOT CR10A** | Lowest CapEx 10 kg CNC tending vs. Palletizing/welding export templates | [EN Compare](https://roboworldhub.com/models/vs-aubo-i10-vs-dobot-cr10a.html) | [中文对比](https://oversearobot.cn/models/vs-aubo-i10-vs-dobot-cr10a.html) |
+| **JAKA Zu 12 vs. Universal Robots UR10e** | 40%–50% lower CapEx 12 kg arm vs. Global UR+ ecosystem standard | [EN Compare](https://roboworldhub.com/models/vs-jaka-zu12-vs-ur10e.html) | [中文对比](https://oversearobot.cn/models/vs-jaka-zu12-vs-ur10e.html) |
+| **Estun ER20 vs. FANUC M-20iD/25** | Domestic 20 kg 6-axis cost savings vs. 24/7 automotive main-line MTBF | — | [中文对比](https://oversearobot.cn/models/vs-estun-er20-vs-fanuc-m20id25.html) |
+| **Gaussian S50 Pro vs. PUDU CC1** | 30 L malls/hospitals vs. 15 L narrow-aisle 4-in-1 offices | [EN Compare](https://roboworldhub.com/models/vs-gaussian-s50-vs-pudu-cc1.html) | [中文对比](https://oversearobot.cn/models/vs-gaussian-s50-vs-pudu-cc1.html) |
+| **Gaussian S50 Pro vs. Sparkoz TN70-PRO** | 30 L high-footfall malls vs. 70 L underground garages & warehouses | — | [中文对比](https://oversearobot.cn/models/vs-gaussian-s50-vs-sparkoz-tn70.html) |
+| **HIKROBOT Q3 vs. Geek+ P800 AMR** | Discrete factory MES feeding vs. Global e-commerce goods-to-person | [EN Compare](https://roboworldhub.com/models/vs-hikrobot-q3-vs-geekplus-p800.html) | [中文对比](https://oversearobot.cn/models/vs-hikrobot-q3-vs-geekplus-p800.html) |
+| **KEENON T10 vs. PUDU BellaBot Pro** | 59 cm narrow-aisle value vs. 18.5" ad display & independent suspension | — | [中文对比](https://oversearobot.cn/models/vs-keenon-t10-vs-pudu-bella.html) |
+
+---
+
+## Live Interactive Tools, Pricing Guides & Video Breakdowns (224 Verified Pages)
+- **English Interactive Hub (99 Model, Comparison & Guide Pages · Compare & ROI Calculator)**: https://roboworldhub.com/models/
 - **English Pricing, Ranking & Sourcing Guides (13 Hubs)**:
   - [Humanoid Prices](https://roboworldhub.com/models/price-humanoid.html) · [Quadruped / Robot Dog Prices](https://roboworldhub.com/models/price-quadruped.html) · [Cobot Prices](https://roboworldhub.com/models/price-cobot.html)
   - [Commercial Cleaning Robots](https://roboworldhub.com/models/price-cleaning.html) · [Delivery & Hotel Robots](https://roboworldhub.com/models/price-delivery.html) · [Warehouse AMR / AGV](https://roboworldhub.com/models/price-amr-agv.html) · [Industrial 6-Axis & SCARA](https://roboworldhub.com/models/price-industrial.html)
   - [Top Chinese Humanoids](https://roboworldhub.com/models/ranking-china-humanoids.html) · [Unitree Buying Guide](https://roboworldhub.com/models/unitree-buying-guide.html) · [Cobot vs. 6-Axis Arm](https://roboworldhub.com/models/cobot-vs-industrial-arm.html) · [Sourcing from China](https://roboworldhub.com/models/china-robot-suppliers-guide.html)
   - [Robot Rental Rates](https://roboworldhub.com/models/robot-rental.html) · [Robot Buying RFQ Checklist & BOM](https://roboworldhub.com/models/rfq-checklist.html)
-- **Chinese 109-Page Hub (86 Models + 23 Pricing/Ranking/Selection Guides + 1,854 Company Profiles)**:
+- **Chinese 125-Page Hub (86 Models + 16 Head-to-Head Comparisons + 23 Pricing/Ranking/Selection Guides + 1,854 Company Profiles)**:
   - [Humanoid Prices](https://oversearobot.cn/models/price-humanoid.html) · [Quadruped Prices](https://oversearobot.cn/models/price-quadruped.html) · [Cobot Prices](https://oversearobot.cn/models/price-cobot.html)
   - [Commercial Cleaning](https://oversearobot.cn/models/price-cleaning.html) · [Delivery & Cooking](https://oversearobot.cn/models/price-delivery.html) · [AMR / AGV](https://oversearobot.cn/models/price-amr-agv.html) · [Industrial 6-Axis](https://oversearobot.cn/models/price-industrial.html)
   - [China Humanoid Makers](https://oversearobot.cn/models/ranking-humanoid.html) · [Underwater ROV Makers](https://oversearobot.cn/models/ranking-underwater.html) · [Robot Rental Guide](https://oversearobot.cn/models/robot-rental.html) · [Showroom & Exhibition Guide](https://oversearobot.cn/models/scene-exhibition.html) · [Standard RFQ Template](https://oversearobot.cn/models/rfq-checklist.html) · [Buy vs. Rent ROI Guide](https://oversearobot.cn/models/roi-guide.html) · [15 Buying FAQs](https://oversearobot.cn/models/faq-buying.html)
