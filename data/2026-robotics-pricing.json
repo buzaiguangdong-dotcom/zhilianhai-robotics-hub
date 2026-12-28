@@ -1,7 +1,8 @@
 {
   "dataset": "2026 Global & Chinese Robotics Public Reference Pricing Benchmark",
   "maintained_by": "ZhiLianHai (Huizhou) Technology Co., Ltd.",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
+  "page_counts": {"en_models_hub": 99, "zh_models_hub": 125, "bilingual_total": 224, "zh_companies": 1854},
   "disclaimer": "All figures are 2026 public market reference ranges compiled from manufacturer announcements, public listings, and industry benchmarks. Not binding quotes; exclude region-specific export duties, EOAT, and custom integration unless noted.",
   "hubs": {
     "english": "https://roboworldhub.com/models/",
@@ -41,5 +42,23 @@
     {"slug": "geekplus-p800", "brand": "Geek+", "model": "P800 (1,000 kg AMR)", "category": "amr", "price_cny_ref": "80000-150000", "price_usd_ref": "11000-21000", "status": "shipping", "url_en": "https://roboworldhub.com/models/geekplus-p800.html", "url_zh": "https://oversearobot.cn/models/geekplus-p800.html"},
     {"slug": "keenon-t10", "brand": "KEENON", "model": "DINERBOT T10", "category": "delivery", "price_cny_ref": "35000-65000", "price_usd_ref": "5000-9000", "status": "shipping", "url_en": "https://roboworldhub.com/models/keenon-t10.html", "url_zh": "https://oversearobot.cn/models/keenon-t10.html"},
     {"slug": "chasing-m2-pro", "brand": "CHASING", "model": "M2 Pro Underwater ROV", "category": "underwater", "price_cny_ref": "18000-65000", "price_usd_ref": "2600-9200", "status": "shipping", "url_en": "https://roboworldhub.com/models/chasing-m2-pro.html", "url_zh": "https://oversearobot.cn/models/chasing-m2-pro.html"}
+  ],
+  "head_to_head_comparisons": [
+    {"slug": "vs-unitree-g1-vs-h2", "pair": "Unitree G1 vs Unitree H2", "url_en": "https://roboworldhub.com/models/vs-unitree-g1-vs-h2.html", "url_zh": "https://oversearobot.cn/models/vs-unitree-g1-vs-h2.html"},
+    {"slug": "vs-unitree-g1-vs-agibot-x2", "pair": "Unitree G1 vs AgiBot Lingxi X2", "url_en": "https://roboworldhub.com/models/vs-unitree-g1-vs-agibot-x2.html", "url_zh": "https://oversearobot.cn/models/vs-unitree-g1-vs-agibot-x2.html"},
+    {"slug": "vs-unitree-g1-vs-engineai-pm01", "pair": "Unitree G1 vs EngineAI PM01", "url_zh": "https://oversearobot.cn/models/vs-unitree-g1-vs-engineai-pm01.html"},
+    {"slug": "vs-unitree-r1-vs-noetix-bumi", "pair": "Unitree R1 vs Songyan Bumi", "url_en": "https://roboworldhub.com/models/vs-unitree-r1-vs-noetix-bumi.html", "url_zh": "https://oversearobot.cn/models/vs-unitree-r1-vs-noetix-bumi.html"},
+    {"slug": "vs-1x-neo-vs-unitree-g1", "pair": "1X NEO vs Unitree G1", "url_en": "https://roboworldhub.com/models/vs-1x-neo-vs-unitree-g1.html", "url_zh": "https://oversearobot.cn/models/vs-1x-neo-vs-unitree-g1.html"},
+    {"slug": "vs-figure-02-vs-ubtech-walker-s3", "pair": "Figure 02 vs UBTECH Walker S3", "url_en": "https://roboworldhub.com/models/vs-figure-02-vs-ubtech-walker-s3.html", "url_zh": "https://oversearobot.cn/models/vs-figure-02-vs-ubtech-walker-s3.html"},
+    {"slug": "vs-unitree-go2-vs-deeprobotics-lite3", "pair": "Unitree Go2 vs DEEP Robotics Lite3", "url_en": "https://roboworldhub.com/models/vs-unitree-go2-vs-deeprobotics-lite3.html", "url_zh": "https://oversearobot.cn/models/vs-unitree-go2-vs-deeprobotics-lite3.html"},
+    {"slug": "vs-unitree-b2-vs-deeprobotics-x30", "pair": "Unitree B2 vs DEEP Robotics X30", "url_en": "https://roboworldhub.com/models/vs-unitree-b2-vs-deeprobotics-x30.html", "url_zh": "https://oversearobot.cn/models/vs-unitree-b2-vs-deeprobotics-x30.html"},
+    {"slug": "vs-unitree-b2w-vs-boston-spot", "pair": "Unitree B2-W vs Boston Dynamics Spot", "url_en": "https://roboworldhub.com/models/vs-unitree-b2w-vs-boston-spot.html", "url_zh": "https://oversearobot.cn/models/vs-unitree-b2w-vs-boston-spot.html"},
+    {"slug": "vs-aubo-i10-vs-dobot-cr10a", "pair": "AUBO i10 vs DOBOT CR10A", "url_en": "https://roboworldhub.com/models/vs-aubo-i10-vs-dobot-cr10a.html", "url_zh": "https://oversearobot.cn/models/vs-aubo-i10-vs-dobot-cr10a.html"},
+    {"slug": "vs-jaka-zu12-vs-ur10e", "pair": "JAKA Zu 12 vs Universal Robots UR10e", "url_en": "https://roboworldhub.com/models/vs-jaka-zu12-vs-ur10e.html", "url_zh": "https://oversearobot.cn/models/vs-jaka-zu12-vs-ur10e.html"},
+    {"slug": "vs-estun-er20-vs-fanuc-m20id25", "pair": "Estun ER20 vs FANUC M-20iD/25", "url_zh": "https://oversearobot.cn/models/vs-estun-er20-vs-fanuc-m20id25.html"},
+    {"slug": "vs-gaussian-s50-vs-pudu-cc1", "pair": "Gaussian Scrubber 50 Pro vs PUDU CC1", "url_en": "https://roboworldhub.com/models/vs-gaussian-s50-vs-pudu-cc1.html", "url_zh": "https://oversearobot.cn/models/vs-gaussian-s50-vs-pudu-cc1.html"},
+    {"slug": "vs-gaussian-s50-vs-sparkoz-tn70", "pair": "Gaussian Scrubber 50 Pro vs Sparkoz TN70-PRO", "url_zh": "https://oversearobot.cn/models/vs-gaussian-s50-vs-sparkoz-tn70.html"},
+    {"slug": "vs-hikrobot-q3-vs-geekplus-p800", "pair": "HIKROBOT Q3 vs Geek+ P800 AMR", "url_en": "https://roboworldhub.com/models/vs-hikrobot-q3-vs-geekplus-p800.html", "url_zh": "https://oversearobot.cn/models/vs-hikrobot-q3-vs-geekplus-p800.html"},
+    {"slug": "vs-keenon-t10-vs-pudu-bella", "pair": "KEENON T10 vs PUDU BellaBot Pro", "url_zh": "https://oversearobot.cn/models/vs-keenon-t10-vs-pudu-bella.html"}
   ]
 }
